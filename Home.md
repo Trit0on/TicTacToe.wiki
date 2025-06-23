@@ -1,6 +1,6 @@
-Welcome to the TicTacToe wiki!
+# Welcome to the TicTacToe wiki!
 
-##Sommaire
+## Sommaire
 > [Mission 1: Mise en place d'une version du projet](https://github.com/Trit0on/TicTacToe/wiki/Mission-1:-Mise-en-place-d'une-version-du-projet)
 
 > [Mission 2: Mise en ligne du projet](https://github.com/Trit0on/TicTacToe/wiki/Mission-2:-Mise-en-ligne-du-projet)
@@ -9,4 +9,4 @@ Welcome to the TicTacToe wiki!
 
 > [Mission 4: Mise en place d'une stratégie de sécurité](https://github.com/Trit0on/TicTacToe/wiki/Mission-4:-Mise-en-place-d'une-strat%C3%A9gie-de-s%C3%A9curit%C3%A9)
 
-##Enjoy!
+### Enjoy!
