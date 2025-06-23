@@ -1,5 +1,7 @@
 # Welcome to the TicTacToe wiki!
 
+Ici, on va expliquer nos différentes missions et démarches réalisées répondre aux missions demandées.
+
 ## Sommaire
 > [Mission 1: Mise en place d'une version du projet](https://github.com/Trit0on/TicTacToe/wiki/Mission-1:-Mise-en-place-d'une-version-du-projet)
 
