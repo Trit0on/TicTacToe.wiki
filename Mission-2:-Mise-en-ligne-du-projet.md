@@ -58,10 +58,11 @@ jobs:
 🔗 Environnements configurés :
 
 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Description   | Nom Render    | URL       |
+| ------------- | ------------- | -------------|
+| dev  | TicTacToe  |https://tictactoe-dev-s4fi.onrender.com|
+| staging  | TicTacToe-Staging  |https://tictactoe-1-g87f.onrender.com|
+| prod  | TicTacToe  |https://tictactoe-7987.onrender.com|
 
 	•	Chaque service Render est lié à une branche Git spécifique sur GitHub.
 	•	Render détecte automatiquement les pushs et déclenche le déploiement.
