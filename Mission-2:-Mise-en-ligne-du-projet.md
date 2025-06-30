@@ -24,6 +24,8 @@ Mettre en ligne automatiquement l’application TicTacToe via Render, avec un wo
 Exécuter automatiquement les tests (npm test) pour s’assurer que l’application fonctionne correctement avant tout déploiement.
 
 🧪 Fichier .github/workflows/test.yml : 
+
+
 name: Run Tests
 
 on:
