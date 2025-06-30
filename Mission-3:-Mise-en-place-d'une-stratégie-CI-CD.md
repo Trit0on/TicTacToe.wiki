@@ -1,16 +1,50 @@
-# 🔁 Mission 3 : Mise en place d’une stratégie CI/CD
+# 📚 Documentation des Workflows CI/CD
 
-## Automatiser les tests et garantir la qualité du code
+Ce document décrit les workflows CI/CD mis en place pour le projet, notamment les tests automatisés via GitHub Actions ainsi que les vérifications locales grâce à Husky.
 
-### Étapes réalisées :
+## 📂 Structure des workflows
 
-- Configuration de `.gitlab-ci.yml` pour intégrer :
-  - Linting (ESLint)
-  - Tests automatisés (unitaires via Jest)
-- Ajout des badges dans le `README.md` : build status, couverture, etc.
-- Intégration de **Husky** pour des hooks en local (`pre-commit`, `pre-push`)
-- Mise en place de **Commitizen** pour des commits standardisés (`feat`, `fix`, etc.)
+Les workflows disponibles dans `.github/workflows/` sont :
 
-### Résultat :
+- `tests.yml` – **Tests automatisés** sur les branches `main`, `dev` et `staging`.
+- `ci-nodejs.yml` – **Intégration continue** sur les branches `main` et `master`.
 
-Chaque commit déclenche automatiquement un pipeline CI. Le code est testé, vérifié, et validé avant d’être mergé.
+---
+
+## 1️⃣ Tests Automatisés – `tests.yml`
+
+**Déclencheurs (`on`) :**
+- `push` et `pull_request` sur les branches : `main`, `dev`, `staging`
+
+**Jobs exécutés :**
+
+| Étape               | Description                                 |
+|---------------------|---------------------------------------------|
+| Checkout repository | Récupération du code                        |
+| Setup Node.js       | Installation de Node.js version 18          |
+| Install dependencies| Installation des dépendances avec `npm`     |
+| Run tests           | Exécution des tests unitaires avec `npm test` |
+
+---
+
+## 2️⃣ Intégration Continue – `ci-nodejs.yml`
+
+**Déclencheurs :**
+- `push` et `pull_request` sur les branches : `main`, `master`
+
+**Étapes :**
+1. Checkout du dépôt
+2. Setup de Node.js (v18)
+3. Installation des dépendances via `npm install`
+4. Exécution des tests unitaires avec `npm test`
+
+---
+
+## 3️⃣ Vérifications locales – Husky
+
+Nous avons configuré **Husky** avec un hook `pre-commit` exécutant :
+
+```bash
+#!/bin/sh
+. "$(dirname "$0")/_/husky.sh"
+npx lint-staged
