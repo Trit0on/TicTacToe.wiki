@@ -10,6 +10,10 @@ Un nouveau développeur a rejoint l’équipe et a accidentellement introduit un
 
 * Correction du code en rétablissant les bonnes pratiques et la logique d’origine
 
+**OU**
+
+* `git revert 'HASH DU COMMIT'`
+
 * Commit de la version corrigée avec message clair dans Git
 
 * Ajout de paramètres de sécurité sur le projet (Protéger la branche principale, validations nécessaires pour la fusion de branches, etc.)
