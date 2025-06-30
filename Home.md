@@ -3,7 +3,7 @@
 Ici, on va expliquer nos différentes missions et démarches réalisées répondre aux missions demandées.
 
 ## Sommaire
-> [Mission 1: Mise en place d'une version du projet](https://github.com/Trit0on/TicTacToe/wiki/Mission-1:-Mise-en-place-d'une-version-du-projet)
+> [Mission 1: Mise en place d'une version du projet](https://github.com/Trit0on/TicTacToe/wiki/Mission-1:-Nouveau-d%C3%A9veloppeur)
 
 > [Mission 2: Mise en ligne du projet](https://github.com/Trit0on/TicTacToe/wiki/Mission-2:-Mise-en-ligne-du-projet)
 
