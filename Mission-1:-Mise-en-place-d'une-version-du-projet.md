@@ -24,4 +24,4 @@ Le développeur débutant à modifié le fichier .husky/pre-commit qui permettai
 
 **Résultat :**
 
-Le code fonctionne à nouveau comme prévu, il faut désormais plus de 2 validations nécessaires par les développeurs du projet pour fusionner une branche sur la branche principale. 
+Le code fonctionne à nouveau comme prévu, il faut désormais plus de 2 validations nécessaires par les développeurs du projet pour fusionner une branche sur la branche principale. Et le fichier de pre-commit a été fixé.
