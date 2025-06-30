@@ -26,16 +26,16 @@ Exécuter automatiquement les tests (npm test) pour s’assurer que l’applicat
 🧪 Fichier .github/workflows/test.yml : 
 
 
-name: Run Tests
+    name: Run Tests
 
-on:
-  push:
+    on:
+    push:
     branches: [main, dev, staging]
-  pull_request:
+    pull_request:
     branches: [main, dev, staging]
 
-jobs:
-  test:
+    jobs:
+    test:
     runs-on: ubuntu-latest
 
     steps:
