@@ -10,7 +10,7 @@ Un nouveau développeur a rejoint l’équipe et a accidentellement introduit un
 
 * Correction du code en rétablissant les bonnes pratiques et la logique d’origine
 
-**OU**
+   **OU**
 
 * `git revert 'HASH DU COMMIT'`
 
