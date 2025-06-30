@@ -16,4 +16,4 @@ Un nouveau développeur a rejoint l’équipe et a accidentellement introduit un
 
 **Résultat:**
 
-Le code fonctionne à nouveau comme prévu.
+Le code fonctionne à nouveau comme prévu, il faut désormais plus de 2 validations nécessaires par les développeurs du projet pour fusionner une branche sur la branche principale. 
