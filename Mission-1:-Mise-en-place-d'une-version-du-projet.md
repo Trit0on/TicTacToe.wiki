@@ -2,7 +2,7 @@
 
 Un nouveau développeur a rejoint l’équipe et a accidentellement introduit un bug lors de ses premières modifications. Le code ne compile plus / plante dans certaines conditions.
 
-**Étapes à réaliser:**
+**Étapes à réaliser :**
 
 * Analyse des différences avec les dernières versions stables (comparaison des commits / fichiers modifiés)
 
@@ -18,6 +18,10 @@ Un nouveau développeur a rejoint l’équipe et a accidentellement introduit un
 
 * Ajout de paramètres de sécurité sur le projet (Protéger la branche principale, validations nécessaires pour la fusion de branches, etc.)
 
-**Résultat:**
+**Bug du développeur débutant :**
+
+Le développeur débutant à modifié le fichier .husky/pre-commit qui permettait de réaliser les tests de formatage/linting
+
+**Résultat :**
 
 Le code fonctionne à nouveau comme prévu, il faut désormais plus de 2 validations nécessaires par les développeurs du projet pour fusionner une branche sur la branche principale. 
