@@ -23,6 +23,7 @@ Mettre en ligne automatiquement l’application TicTacToe via Render, avec un wo
 	•	Vérifie que l’application fonctionne correctement (via npm test) avant tout déploiement.
 
 🧪 Fichier .github/workflows/test.yml : 
+
 `name: Run Tests
 
 on:
@@ -48,7 +49,7 @@ jobs:
         run: npm install
 
       - name: Run tests
-        run: npm test
+        run: npm test`
 
 ✅ Ce pipeline se lance automatiquement pour chaque push ou PR sur main, dev ou staging.
 
